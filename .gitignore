@@ -1,0 +1,18 @@
+# Unreal Engine - generated / regenerable
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+**/.vs/
+Build/
+
+# Packaged game (not in the repo)
+packaged/
+
+# Binaries: keep only the small editor module so the project opens without compiling
+Binaries/**
+!Binaries/
+!Binaries/Win64/
+!Binaries/Win64/UnrealEditor-Wildpath.dll
+!Binaries/Win64/UnrealEditor.modules
+*.pdb

@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Binary files - never touch line endings
+*.uasset binary
+*.umap binary
+*.dll binary
